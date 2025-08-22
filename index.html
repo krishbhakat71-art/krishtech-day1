@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hello KrishTech 🚀</title>
+  <meta name="description" content="Day 1 — Simple hello page for Krish's 7‑Day Challenge" />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #11182b;
+      --text: #e8eefc;
+      --muted: #9bb0d1;
+      --accent: #6ea8fe;
+      --ring: rgba(110,168,254,.35);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fbff;
+        --card: #ffffff;
+        --text: #0c1222;
+        --muted: #4a5a78;
+        --accent: #2563eb;
+        --ring: rgba(37,99,235,.25);
+      }
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, "Noto Sans", Cantarell, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 800px at 80% -10%, var(--ring), transparent 40%), var(--bg);
+      color: var(--text);
+      display:grid; place-items:center;
+      padding: 24px;
+    }
+    .card{
+      width:min(880px, 100%);
+      background: linear-gradient(180deg, color-mix(in hsl, var(--card), black 6%), var(--card));
+      border: 1px solid color-mix(in hsl, var(--card), white 8%);
+      border-radius: 24px; padding: 28px; box-shadow: 0 10px 30px rgba(0,0,0,.25);
+      position: relative; overflow: hidden;
+      outline: 2px solid transparent;
+    }
+    .glow{position:absolute; inset:-2px; background: conic-gradient(from 180deg at 50% 50%, transparent, var(--ring), transparent 60%);
+      filter: blur(18px); opacity:.45; pointer-events:none;}
+    h1{font-size: clamp(32px, 4vw, 56px); line-height:1.1; margin: 0 0 12px}
+    .sub{font-size: clamp(16px, 2vw, 20px); color: var(--muted); margin-bottom: 24px}
+    .row{display:flex; flex-wrap:wrap; gap:12px; margin: 18px 0 6px}
+    .btn{
+      appearance:none; border:1px solid color-mix(in hsl, var(--accent), black 20%); background: var(--accent);
+      color: white; padding: 12px 18px; border-radius: 999px; font-weight: 700; letter-spacing:.2px;
+      text-decoration:none; display:inline-flex; align-items:center; gap:10px; box-shadow: 0 6px 18px rgba(0,0,0,.25);
+      transition: transform .12s ease, box-shadow .12s ease, opacity .2s ease;
+    }
+    .btn:hover{transform: translateY(-2px); box-shadow: 0 10px 22px rgba(0,0,0,.28)}
+    .btn.secondary{background: transparent; color: var(--text); border-color: color-mix(in hsl, var(--text), transparent 65%)}
+    code{background: color-mix(in hsl, var(--card), white 8%); padding: 2px 8px; border-radius: 8px; border:1px solid color-mix(in hsl, var(--card), white 12%)}
+    .grid{display:grid; grid-template-columns: 1fr; gap:14px}
+    @media (min-width: 720px){ .grid{grid-template-columns: 1fr 1fr} }
+    .panel{padding:16px; border-radius: 16px; border:1px solid color-mix(in hsl, var(--card), white 10%);
+      background: color-mix(in hsl, var(--card), black 2%)}
+    .bullet{margin:0; padding-left: 18px}
+    .bullet li{margin:6px 0}
+    .tag{display:inline-block; padding:6px 10px; border-radius: 999px; background: color-mix(in hsl, var(--accent), transparent 80%); color: var(--accent); font-weight: 700; border:1px dashed var(--accent)}
+    .float{position:absolute; right:-30px; top:-30px; width:160px; height:160px; background: radial-gradient(circle at 30% 30%, var(--accent), transparent 60%);
+      opacity:.18; filter: blur(10px);}
+    .spin{animation: spin 6s linear infinite}
+    @keyframes spin{to{transform: rotate(360deg)}}
+  </style>
+</head>
+<body>
+  <div class="card" role="main" aria-labelledby="title">
+    <div class="glow"></div>
+    <div class="float spin" aria-hidden="true"></div>
+    <span class="tag">Day 1 • 7‑Day Challenge</span>
+    <h1 id="title">Hello KrishTech 🚀</h1>
+    <p class="sub">ये तेरे 7‑Day Challenge का पहला कदम है। ये पेज GitHub पर डाल और दुनिया को बताने के लिए तैयार हो जा ✨</p>
+
+    <div class="row">
+      <a class="btn" href="#" id="repoBtn">GitHub Repo (add later)</a>
+      <a class="btn secondary" href="#" id="liveBtn">Live Link (after Pages)</a>
+    </div>
+
+    <div class="grid" style="margin-top: 18px;">
+      <section class="panel">
+        <h2 style="margin:8px 0 10px; font-size:20px">इस पेज को कैसे use करें</h2>
+        <ol class="bullet">
+          <li><strong>फ़ाइल का नाम:</strong> इसे <code>index.html</code> के नाम से save करो।</li>
+          <li><strong>GitHub:</strong> नया repo बनाओ (उदा. <code>krishtech-day1</code>) और इस फ़ाइल को upload करो।</li>
+          <li><strong>GitHub Pages:</strong> <em>Settings → Pages → Deploy from branch</em> (branch: <code>main</code>, folder: <code>/root</code>), Save करो।</li>
+          <li>कुछ सेकंड बाद <em>Pages</em> में जो URL दिखेगा, वही तुम्हारा <strong>Live Link</strong> है।</li>
+        </ol>
+      </section>
+
+      <section class="panel">
+        <h2 style="margin:8px 0 10px; font-size:20px">Quick Edit (अपना नाम/लिंक डालो)</h2>
+        <p>नीचे अपना GitHub username डालो ताकि बटन अपने आप सही लिंक दिखाएँ।</p>
+        <label for="user" style="display:block; margin:8px 0 6px">GitHub Username</label>
+        <input id="user" placeholder="e.g. krishtech" style="width:100%; padding:10px 12px; border-radius:12px; border:1px solid color-mix(in hsl, var(--card), white 14%); background: color-mix(in hsl, var(--card), white 4%); color: var(--text);" />
+        <label for="repo" style="display:block; margin:10px 0 6px">Repository Name</label>
+        <input id="repo" placeholder="e.g. krishtech-day1" style="width:100%; padding:10px 12px; border-radius:12px; border:1px solid color-mix(in hsl, var(--card), white 14%); background: color-mix(in hsl, var(--card), white 4%); color: var(--text);" />
+        <button class="btn" style="margin-top:12px" id="apply">Apply Links</button>
+        <p style="margin:10px 0 0; color: var(--muted)">Tip: Repo public रखना ताकि GitHub Pages काम करे।</p>
+      </section>
+    </div>
+
+    <section class="panel" style="margin-top:16px">
+      <h2 style="margin:8px 0 10px; font-size:20px">Why this matters</h2>
+      <p>आज से consistency शुरू। छोटा कदम, बड़ा असर — कल <strong>Portfolio Page</strong>, परसों <strong>Calculator</strong>। Keep shipping 🚢</p>
+    </section>
+  </div>
+
+  <script>
+    const user = document.getElementById('user');
+    const repo = document.getElementById('repo');
+    const apply = document.getElementById('apply');
+    const repoBtn = document.getElementById('repoBtn');
+    const liveBtn = document.getElementById('liveBtn');
+
+    apply?.addEventListener('click', () => {
+      const u = (user.value || '').trim();
+      const r = (repo.value || '').trim();
+      if(!u || !r){
+        alert('GitHub username और repository name दोनों भरें।');
+        return;
+      }
+      const repoUrl = `https://github.com/${u}/${r}`;
+      const liveUrl = `https://${u}.github.io/${r}/`;
+      repoBtn.href = repoUrl;
+      liveBtn.href = liveUrl;
+      repoBtn.textContent = 'Open Repository';
+      liveBtn.textContent = 'Open Live Page';
+    });
+  </script>
+</body>
+</html>
